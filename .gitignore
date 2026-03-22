@@ -1,0 +1,18 @@
+# Ignore dataset
+dataset/
+CANCER/
+CANCER (1)/
+NON CANCER/
+NON CANCER (1)/
+
+# Images
+*.jpg
+*.jpeg
+*.png
+
+# Model (optional)
+*.h5
+
+# Python cache
+__pycache__/
+
